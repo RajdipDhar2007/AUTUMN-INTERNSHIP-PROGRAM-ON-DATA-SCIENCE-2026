@@ -1,8 +1,10 @@
 <div align="center">
 
-# 🎓 Autumn Internship Program on Data Science 2026
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/hero-still.webp"><img src="docs/art/hero.webp" width="100%" alt="Autumn Internship 2026: a study desk stands in an October forest with a lantern and books while maple leaves drift down for ever"></picture>
 
-### IDEAS – Technology Innovation Hub · Indian Statistical Institute (ISI), Kolkata
+### Autumn Internship Program on Data Science 2026
+
+#### IDEAS – Technology Innovation Hub · Indian Statistical Institute (ISI), Kolkata
 
 _My coursework, lab notebooks, apps and assignments from the internship. It covers Python fundamentals, machine learning, deep learning, computer vision and MLOps with Docker._
 
@@ -20,8 +22,6 @@ _My coursework, lab notebooks, apps and assignments from the internship. It cove
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 
 </div>
-
----
 
 ## 📑 Table of Contents
 
@@ -42,9 +42,10 @@ _My coursework, lab notebooks, apps and assignments from the internship. It cove
 - [Acknowledgements](#-acknowledgements)
 - [Author](#-author)
 
----
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/show-still.webp"><img src="docs/art/show.webp" width="100%" alt="A laptop under the trees plays the thermal video from the computer vision class, with six real notebook charts pegged on a line above it"></picture>
 
-## 🌟 Overview
+<a name="-overview"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-overview-still.webp"><img src="docs/art/title-overview.webp" width="100%" alt="The season: Overview"></picture>
 
 This repository collects my work from the **IDEAS-TIH Autumn Internship Program on Data Science 2026**. It starts with Python syntax and ends with machine-learning models served from Docker containers.
 
@@ -56,9 +57,8 @@ This repository collects my work from the **IDEAS-TIH Autumn Internship Program 
 | 👁️ **Computer vision**  | YOLO object detection, oriented bounding boxes on aerial imagery, and real-time virtual lipstick         |
 | 📝 **Assignments**      | COVID-19 dashboard, data ingestion with reports, data storytelling, and an AI case study                 |
 
----
-
-## 🧭 Learning Path
+<a name="-learning-path"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-path-still.webp"><img src="docs/art/title-path.webp" width="100%" alt="Learning path"></picture>
 
 ```mermaid
 flowchart LR
@@ -71,9 +71,8 @@ flowchart LR
     F --> G[📝 Assignments<br/>dashboards · storytelling]
 ```
 
----
-
-## 📂 Repository Structure
+<a name="-repository-structure"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-structure-still.webp"><img src="docs/art/title-structure.webp" width="100%" alt="The branches: Repository Structure"></picture>
 
 ```
 AUTUMN INTERNSHIP PROGRAM ON DATA SCIENCE 2026/
@@ -119,9 +118,8 @@ AUTUMN INTERNSHIP PROGRAM ON DATA SCIENCE 2026/
     └── COVID -19 dataset/
 ```
 
----
-
-## 📚 Modules
+<a name="-modules"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-modules-still.webp"><img src="docs/art/title-modules.webp" width="100%" alt="Modules"></picture>
 
 ### 1. 🐍 Python Basics
 
@@ -133,8 +131,6 @@ AUTUMN INTERNSHIP PROGRAM ON DATA SCIENCE 2026/
 | **Class 2** | Lists and slicing, string methods (`strip`, `replace`, `find`), functions, `while` loops, prime and Armstrong-number programs, recursion (factorial, power)                      |
 | **Class 3** | List methods (`append`, `pop`, `insert`), list comprehensions, dictionaries, tuples, sets, classes and objects, constructors and `self`                                          |
 | **Class 4** | OOP pillars (abstraction, encapsulation, inheritance), NumPy array creation, introduction to Pandas                                                                              |
-
----
 
 ### 2. 🤖 Machine Learning (`ML/`)
 
@@ -148,8 +144,6 @@ AUTUMN INTERNSHIP PROGRAM ON DATA SCIENCE 2026/
 | [Class 3: Logistic Regression → MLP](ML/Class_3_LogisticRegression_MLP.ipynb) | The bridge to deep learning: single-layer perceptron, the 4 math pillars of neural nets, hyperparameters, **multi-layer perceptron in PyTorch**, decision boundaries                        | Breast Cancer Wisconsin |
 | [Class 3: Clustering](ML/Class_3_Introduction_To_Clustering.ipynb)            | Unsupervised learning, **K-Means** (with animation), real-world uses, **DBSCAN**, K-Means vs. DBSCAN                                                                                        | Synthetic data          |
 | [ML Practice](ML/ML_Practice.ipynb)                                           | All of the classes above in one notebook for revision                                                                                                                                       | —                       |
-
----
 
 ### 3. 🧠 Deep Learning (`DL/`)
 
@@ -169,7 +163,7 @@ This notebook builds the core mechanism behind Transformers step by step:
 
 > 📖 Based on _Vaswani et al., "Attention Is All You Need" (NeurIPS 2017)_.
 
----
+<a name="4--computer-vision-cv"></a>
 
 ### 4. 👁️ Computer Vision (`CV/`)
 
@@ -183,8 +177,6 @@ This notebook builds the core mechanism behind Transformers step by step:
 | `irw01/` … `irw11/`                                                       | 11 **thermal-infrared video sequences** (10,190 frames, 320×240 JPEG) of a person walking outdoors, kept as raw frames for CV experiments                                                                                                                                                                                             |
 
 > 💡 The YOLO notebooks download their datasets with `git clone` and `wget` and use `/content/` paths, so they are easiest to run on **Google Colab** with a GPU runtime.
-
----
 
 ### 5. 🐳 AIOps: Docker for ML
 
@@ -223,7 +215,7 @@ docker compose restart app         # reload the new model
 docker compose down -v             # clean up, including the volume
 ```
 
----
+<a name="6--streamlit-apps-codes"></a>
 
 ### 6. 🖥️ Streamlit Apps (`CODES/`)
 
@@ -262,8 +254,6 @@ Upload a CSV or Parquet file and practise SQL on an in-memory **DuckDB** `employ
 
 A travel-blog page that shows Streamlit layout basics: a sidebar with anchor navigation, metrics, columns, dividers, and custom CSS for coloured headers.
 
----
-
 ### 7. 📝 Assignments
 
 📁 [`ASSIGNMENT/`](ASSIGNMENT/): full brief in [`Assignment.md`](ASSIGNMENT/Assignment.md)
@@ -277,9 +267,8 @@ A travel-blog page that shows Streamlit layout basics: a sidebar with anchor nav
 
 📄 **Case study:** [`Coding_by_AI_Case_Study.docx`](ASSIGNMENT/Coding_by_AI_Case_Study.docx), _"Coding by Artificial Intelligence: How AI Is Reshaping Software Development"_. It is organised with the Pyramid Principle (headline → supporting points → evidence → details) and draws on the GitHub Copilot experiment, Stack Overflow surveys, the Stanford/NYU security study, the METR trial and SWE-bench.
 
----
-
-## 🚀 Getting Started
+<a name="-getting-started"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-start-still.webp"><img src="docs/art/title-start.webp" width="100%" alt="Get started: Getting Started"></picture>
 
 ### Prerequisites
 
@@ -291,7 +280,7 @@ A travel-blog page that shows Streamlit layout basics: a sidebar with anchor nav
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Rajdip-Dhar/AUTUMN-INTERNSHIP-PROGRAM-ON-DATA-SCIENCE-2026.git
+git clone https://github.com/RajdipDhar2007/AUTUMN-INTERNSHIP-PROGRAM-ON-DATA-SCIENCE-2026.git
 cd AUTUMN-INTERNSHIP-PROGRAM-ON-DATA-SCIENCE-2026
 ```
 
@@ -368,9 +357,8 @@ docker run -p 8501:8501 iris-streamlit
 
 </details>
 
----
-
-## 📊 Datasets
+<a name="-datasets"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-data-still.webp"><img src="docs/art/title-data.webp" width="100%" alt="Datasets"></picture>
 
 | Dataset                                                                       | Location / Source                                                                                            | Used in                     |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | --------------------------- |
@@ -385,9 +373,8 @@ docker run -p 8501:8501 iris-streamlit
 | Football Image Dataset                                                        | [skaczylo/Football-Image-Dataset](https://github.com/skaczylo/Football-Image-Dataset)                        | CV 01A                      |
 | DOTA128                                                                       | [Ultralytics assets](https://github.com/ultralytics/assets/releases)                                         | CV 01B                      |
 
----
-
-## 🛠️ Tech Stack
+<a name="-tech-stack"></a><a name="️-tech-stack"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-stack-still.webp"><img src="docs/art/title-stack.webp" width="100%" alt="Tech stack"></picture>
 
 | Area                 | Tools                                                                                                                  |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------- |
@@ -401,9 +388,8 @@ docker run -p 8501:8501 iris-streamlit
 | **MLOps**            | Docker, Docker Compose, VS Code Dev Containers, joblib/pickle                                                          |
 | **Communication**    | Pyramid Principle, 7 Cs of communication, ReportLab, MS Word                                                           |
 
----
-
-## 🙏 Acknowledgements
+<a name="-acknowledgements"></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/title-thanks-still.webp"><img src="docs/art/title-thanks.webp" width="100%" alt="Thank you: Acknowledgements"></picture>
 
 - **IDEAS – Technology Innovation Hub, Indian Statistical Institute (ISI), Kolkata**, for organising the Autumn Internship Program 2026.
 - **Dr. Sujoy Kumar Biswas**, Head of Research & Innovation, IDEAS-TIH, and Founder of [AIMP LABS](https://www.aimplabs.org), who wrote the Computer Vision and AIOps material.
@@ -411,8 +397,6 @@ docker run -p 8501:8501 iris-streamlit
 - The open-source communities behind scikit-learn, PyTorch, Ultralytics, MediaPipe, Streamlit, DuckDB and Docker.
 
 > ⚠️ Instructional material in this repository belongs to its original authors and is shared here for learning purposes.
-
----
 
 ## 👤 Author
 
@@ -422,6 +406,10 @@ docker run -p 8501:8501 iris-streamlit
 
 <div align="center">
 
+<a href="https://github.com/RajdipDhar2007/AUTUMN-INTERNSHIP-PROGRAM-ON-DATA-SCIENCE-2026/stargazers"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/foot-still.webp"><img src="docs/art/foot.webp" width="100%" alt="Drop a star: letters on the forest floor and a gold star falling with the leaves"></picture></a>
+
 ⭐ **If you find this repository useful, please consider giving it a star!** ⭐
+
+<sub>The films on this page are 3D scenes built and path traced in Blender for this README. The laptop and the pinned prints show real outputs from the notebooks here. Models and textures from <a href="https://polyhaven.com">Poly Haven</a> (CC0).</sub>
 
 </div>
